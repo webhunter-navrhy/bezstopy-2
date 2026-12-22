@@ -1,10 +1,9 @@
 {
-  "url": "http://127.0.0.1:53482/bezstopy-2/",
+  "url": "https://webhunter-navrhy.github.io/bezstopy-2/",
   "ok": true,
   "chyby": [],
   "varovani": [
-    "Web má noindex (u ostrého webu pravděpodobně chyba)",
-    "Dotykové cíle <40 px na mobilu: 3× (např. input \"\" 22×22; input \"\" 187×33; a \"Blog\" 34×42)"
+    "Dotykové cíle <40 px na mobilu: 2× (např. input \"\" 22×22; input \"\" 187×33)"
   ],
   "metriky": {
     "sirky": {
@@ -33,16 +32,16 @@
         "pocet_pretekajicich": 0
       }
     },
-    "preneseno_PC_MB": 0.59,
+    "preneseno_PC_MB": 0.56,
     "nejvetsi_obrazek_PC": {
       "kB": 119,
-      "url": "http://127.0.0.1:53482/bezstopy-2/img/osoba-1280.webp"
+      "url": "https://webhunter-navrhy.github.io/bezstopy-2/img/osoba-1280.webp"
     },
     "snimku_PC": 9,
-    "preneseno_mobil_MB": 0.58,
+    "preneseno_mobil_MB": 0.55,
     "nejvetsi_obrazek_mobil": {
       "kB": 119,
-      "url": "http://127.0.0.1:53482/bezstopy-2/img/osoba-1280.webp"
+      "url": "https://webhunter-navrhy.github.io/bezstopy-2/img/osoba-1280.webp"
     },
     "snimku_mobil": 13,
     "seo": {
@@ -60,7 +59,7 @@
       "canonical": true,
       "viewport": true
     },
-    "maly_dotykovy_cil": 3,
+    "maly_dotykovy_cil": 2,
     "font_nadpis": "General Sans",
     "font_text": "General Sans",
     "podstranky": {
