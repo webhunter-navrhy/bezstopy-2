@@ -1,0 +1,60 @@
+{% extends "_base.html" %}
+{% import "_makra.html" as m with context %}
+{% set titulek = "Bezstopy.cz – ochrana online reputace a soukromí" %}
+{% set cesta = "" %}
+{% set tel = site.kontakt.telefon|replace(' ','') %}
+{% block head %}{{ m.faqld(data.faq) }}{% endblock %}
+{% block obsah %}
+<section class="hero">
+  <figure class="sklo" data-sklo=".655,.5" data-sklo-m=".6,.2"><picture><source media="(max-width:899px)" srcset="{{ img_url('herom.png',640) }} 640w, {{ img_url('herom.png',1280) }} 1280w" sizes="100vw">{{ img('hero.png', 'Muž v obleku stojí u okna s výhledem na pražské střechy, zčásti skrytý za žebrovaným sklem', sizes='100vw') }}</picture></figure>
+  <div class="obal hero-in">
+    <h1>Vymažeme, co&nbsp;tam nemá být</h1>
+    <p class="uvod">Odstraňujeme negativní obsah, potlačujeme nežádoucí výsledky a dlouhodobě chráníme vaši online reputaci.</p>
+    <div class="tlacitka"><a class="tl tl-l" href="#konzultace">Konzultace zdarma</a><a class="tl tl-o" href="{{ url('sluzby') }}">Naše služby</a></div>
+  </div>
+</section>
+
+<section class="blok sluzby"><div class="obal">
+  <div class="uvodnik"><h2>Chráníme reputaci jednotlivců, firem a&nbsp;managementu v&nbsp;digitálním prostředí</h2>
+  <p>Máme za sebou přes 100 vyřešených případů a&nbsp;95% úspěšnost. První výsledky bývají vidět do 14&nbsp;dnů a&nbsp;celý případ zůstane mezi námi.</p></div>
+  <div class="sluzby-in">
+    <div class="sluzby-obr">{{ img('sluzby.png', 'Ruka v rukávu obleku klidně zavírá tmavé dveře', sizes='(min-width:900px) 42vw, 100vw') }}</div>
+    <ul class="sluzby-sez" role="list">{% set kot = ['obsah','soukromi','obsah','soukromi','obsah','monitoring'] %}
+    {% for s in data.sluzby %}<li><a href="{{ url('sluzby') }}#{{ kot[loop.index0] }}"><h3>{{ s.nazev }}</h3><p>{{ s.veta }}</p></a></li>
+    {% endfor %}</ul>
+  </div>
+</div></section>
+
+<section class="komu" aria-label="Komu pomáháme">
+  <a class="komu-osoby" href="{{ url('pro-firmy') }}#jednotlivci">{{ img('osoba.png', 'Žena v zeleném kabátu jde ranním náměstím', sizes='(min-width:900px) 50vw, 100vw') }}<div><h2>Jednotlivci</h2><p>Ochrana jména, soukromí a osobní reputace</p></div></a>
+  <a class="komu-firmy" href="{{ url('pro-firmy') }}#firmy">{{ img('firma.png', 'Průčelí kancelářské budovy za soumraku', sizes='(min-width:900px) 50vw, 100vw') }}<div><h2>Firmy a&nbsp;management</h2><p>Ochrana značky, managementu a důvěryhodnosti</p></div></a>
+</section>
+
+<section class="blok postup"><div class="obal">
+  <div class="postup-hl"><h2>Šest kroků k&nbsp;čisté reputaci</h2>{{ img('porada.png', 'Dva lidé u dubového stolu při důvěrné konzultaci', sizes='(min-width:900px) 60vw, 100vw') }}</div>
+  {{ m.kroky(data.kroky) }}
+</div></section>
+
+<section class="krize">
+  <div class="krize-text"><h2>Řešíte krizovou situaci? Jednejte rychle.</h2>
+  <p>Negativní informace se šíří rychle, ale my je odstraníme ještě rychleji. Reagujeme do 24&nbsp;hodin.</p>
+  <a class="krize-tel" href="tel:{{ tel }}">{{ site.kontakt.telefon }}</a></div>
+  <div class="krize-obr">{{ img('krize.png', 'Jediné rozsvícené okno v noční budově', sizes='(min-width:900px) 55vw, 100vw') }}</div>
+</section>
+
+<section class="blok cenik"><div class="obal">
+  <div class="nadpis-radek"><h2>Transparentní ceník</h2><a class="odkaz" href="{{ url('balicky') }}">Co balíčky obsahují</a></div>
+  {{ m.balicky(data.balicky) }}
+</div></section>
+
+<section class="ref-uvod">
+  <figure class="sklo" data-sklo=".42" data-sklo-m="0">{{ img('sklo.png', '', sizes='100vw') }}</figure>
+  <div class="obal ref-in">{% for r in data.reference if r.jmeno == 'Tomáš H.' %}{{ m.reference(r, 'ref-velka') }}{% endfor %}
+  <a class="tl tl-o" href="{{ url('reference') }}">Další reference</a></div>
+</section>
+
+<section class="blok konzultace" id="konzultace"><div class="obal konz-in">
+  <div class="konz-text"><h2>Nezávazná konzultace zdarma</h2><p class="uvod">Popište nám, co chcete z&nbsp;internetu dostat pryč. Ozveme se vám s&nbsp;návrhem řešení.</p>{{ m.dotazy(data.faq) }}</div>
+  {% include "_formular.html" %}
+</div></section>
+{% endblock %}

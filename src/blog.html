@@ -1,0 +1,10 @@
+{% extends "_base.html" %}
+{% import "_makra.html" as m with context %}
+{% set titulek = "Blog – Bezstopy.cz" %}
+{% set popis = "Články o ochraně osobních dat, online reputaci a bezpečnosti na internetu připravujeme." %}
+{% set cesta = "blog/" %}
+{% block obsah %}
+{{ m.hlava('Blog','Píšeme o ochraně soukromí, reputaci a bezpečnosti na internetu. První články právě připravujeme.','hero.png','.655,.5','.6,.3') }}
+<section class="blok"><div class="obal nadpis-vedle"><h2>O&nbsp;čem si tu přečtete</h2><ul class="temata" role="list">{% for b in data.blog %}<li><h3>{{ b.nazev }}</h3><p>{{ b.veta }}</p></li>{% endfor %}</ul></div></section>
+{{ m.zaver() }}
+{% endblock %}

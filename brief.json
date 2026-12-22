@@ -1,0 +1,16 @@
+{
+ "firma":"BezStopy s.r.o.","obor":"online reputace, výmaz negativního obsahu, ochrana soukromí","mesto":"Řevničov","ico":"24628832",
+ "kontakt":{"telefon":"+420 226 226 342","email":"info@bezstopy.cz","adresa":"Masarykova č.p. 47, 270 54 Řevničov","doba":"Po–Pá 9:00–16:00"},
+ "cilova_skupina":"jednotlivci s negativním obsahem nebo záznamem v registru, podnikatelé, firmy a jejich vedení",
+ "ton":"klidný, diskrétní, věcný; vykání; žádné strašení",
+ "brand":{"logo":["static/logo.webp (bílé, na tmavou)","static/favicon.png"],"barvy":{"zelena":"#4F6B31","navy":"#020E1F","navy2":"#051629","seda":"#C5C5C5"},"pismo":"Montserrat (původní web)","claim":"Vymažeme, co tam nemá být"},
+ "fotky":[{"soubor":"portréty klientů u referencí 1024x1024","zdroj":"bezstopy.cz/reference"},{"soubor":"týmová fotka","zdroj":"bezstopy.cz/o-nas","pozn":"zjevně AI, nepoužita"}],
+ "fakta":[
+  {"fakt":"IČO 24628832, C 444437 MS Praha, není plátce DPH","zdroj":"https://bezstopy.cz/obchodni-podminky/"},
+  {"fakt":"100+ vyřešených případů, 95% úspěšnost, 100% diskrétnost, 5/5 spokojenost, první výsledky do 14 dnů","zdroj":"https://bezstopy.cz/"},
+  {"fakt":"reakce na krizi do 24 hodin","zdroj":"https://bezstopy.cz/"},
+  {"fakt":"Základ 6 000 Kč, Professional 15 000 Kč, Premium od 35 000 Kč, Firemní audit individuálně, Monitoring 2 990 Kč/měsíc","zdroj":"https://bezstopy.cz/balicky/"},
+  {"fakt":"6 referencí s křestním jménem a iniciálou","zdroj":"https://bezstopy.cz/reference/"},
+  {"fakt":"první konzultace nezávazná a zdarma","zdroj":"https://bezstopy.cz/kontakt/"}],
+ "chybi":["skutečné fotky týmu","logo ve vektoru (SVG/PDF)","skutečná loga partnerů (na webu je jen opakované logo Google)","články na blog (na webu je jen vzorový příspěvek)","adresy profilů na sociálních sítích","plné znění zásad ochrany osobních údajů a cookies (starý web je automatu nevydal)"]
+}

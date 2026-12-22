@@ -1,0 +1,12 @@
+{% extends "_base.html" %}
+{% import "_makra.html" as m with context %}
+{% set titulek = "Jak to funguje – Bezstopy.cz" %}
+{% set popis = "Šest kroků od první nezávazné konzultace k čisté online reputaci. Celý proces je diskrétní." %}
+{% set cesta = "jak-to-funguje/" %}
+{% block head %}{{ m.faqld(data.faq) }}{% endblock %}
+{% block obsah %}
+{{ m.hlava('Šest kroků k&nbsp;čisté reputaci','Jednoduchý proces ve 6 krocích k vaší čisté online reputaci.','porada.png','.72,.5','.66,.4') }}
+<section class="blok"><div class="obal">{{ m.kroky(data.kroky) }}</div></section>
+<section class="faq"><div class="faq-obr">{{ img('kontakt.png','',sizes='(min-width:900px) 42vw, 100vw') }}</div><div class="faq-text"><h2>Časté dotazy</h2>{{ m.dotazy(data.faq) }}</div></section>
+{{ m.zaver('osoba.png') }}
+{% endblock %}

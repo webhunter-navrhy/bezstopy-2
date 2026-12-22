@@ -1,0 +1,3 @@
+hero, herom, porada, sluzby, firma, osoba, krize, onas: vygenerováno v Gemini 22. 12. 2026, zvětšeno (bez skutečných osob, bez textu)
+sklo = výřez z herom, kontakt = výřez z onas
+logo.webp, favicon.png: bezstopy.cz

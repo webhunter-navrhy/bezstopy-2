@@ -1,0 +1,71 @@
+{
+  "url": "http://127.0.0.1:53482/bezstopy-2/",
+  "ok": true,
+  "chyby": [],
+  "varovani": [
+    "Web má noindex (u ostrého webu pravděpodobně chyba)",
+    "Dotykové cíle <40 px na mobilu: 3× (např. input \"\" 22×22; input \"\" 187×33; a \"Blog\" 34×42)"
+  ],
+  "metriky": {
+    "sirky": {
+      "1440": {
+        "scrollWidth": 1440,
+        "pocet_pretekajicich": 0
+      },
+      "1280": {
+        "scrollWidth": 1280,
+        "pocet_pretekajicich": 0
+      },
+      "1024": {
+        "scrollWidth": 1024,
+        "pocet_pretekajicich": 0
+      },
+      "820": {
+        "scrollWidth": 820,
+        "pocet_pretekajicich": 0
+      },
+      "390": {
+        "scrollWidth": 390,
+        "pocet_pretekajicich": 0
+      },
+      "360": {
+        "scrollWidth": 360,
+        "pocet_pretekajicich": 0
+      }
+    },
+    "preneseno_PC_MB": 0.59,
+    "nejvetsi_obrazek_PC": {
+      "kB": 119,
+      "url": "http://127.0.0.1:53482/bezstopy-2/img/osoba-1280.webp"
+    },
+    "snimku_PC": 9,
+    "preneseno_mobil_MB": 0.58,
+    "nejvetsi_obrazek_mobil": {
+      "kB": 119,
+      "url": "http://127.0.0.1:53482/bezstopy-2/img/osoba-1280.webp"
+    },
+    "snimku_mobil": 13,
+    "seo": {
+      "title": "Bezstopy.cz – ochrana online reputace a soukromí",
+      "description": "Odstraňujeme negativní obsah z internetu, potlačujeme nežádoucí výsledky ve vyhledávání a dlouhodobě",
+      "lang": "cs",
+      "h1": 1,
+      "jsonld": [
+        true,
+        true
+      ],
+      "robots": "noindex, nofollow",
+      "og_image": "https://webhunter-navrhy.github.io/bezstopy-2/og.jpg",
+      "bez_v": [],
+      "canonical": true,
+      "viewport": true
+    },
+    "maly_dotykovy_cil": 3,
+    "font_nadpis": "General Sans",
+    "font_text": "General Sans",
+    "podstranky": {
+      "stranek": 17,
+      "obrazku": 30
+    }
+  }
+}

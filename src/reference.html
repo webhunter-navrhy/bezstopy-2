@@ -1,0 +1,10 @@
+{% extends "_base.html" %}
+{% import "_makra.html" as m with context %}
+{% set titulek = "Reference – Bezstopy.cz" %}
+{% set popis = "Skutečné zkušenosti klientů, kterým jsme pomohli s ochranou online reputace." %}
+{% set cesta = "reference/" %}
+{% block obsah %}
+{{ m.hlava('Důvěra klientů, která mluví za nás','Pomáháme jednotlivcům, firmám i veřejně známým osobnostem chránit jejich reputaci.','sklo.png','.62,.42','.5,.2') }}
+<section class="blok"><div class="obal ref-vse">{% for j in ['Tomáš H.','Michaela Š.','Jan P.','Nikola P.','Vladislav U.','Dan F.'] %}{% for r in data.reference if r.jmeno == j %}{{ m.reference(r) }}{% endfor %}{% endfor %}</div></section>
+{{ m.zaver('porada.png') }}
+{% endblock %}

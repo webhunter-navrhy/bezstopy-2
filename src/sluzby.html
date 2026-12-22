@@ -1,0 +1,13 @@
+{% extends "_base.html" %}
+{% import "_makra.html" as m with context %}
+{% set titulek = "Služby – Bezstopy.cz" %}
+{% set popis = "Odstranění negativního obsahu, ochrana firem a managementu, ochrana soukromí, monitoring reputace a krizové situace." %}
+{% set cesta = "sluzby/" %}
+{% block obsah %}
+{{ m.hlava('Komplexní ochrana digitální reputace','Pomáháme jednotlivcům, firmám i managementu chránit jejich reputaci, soukromí a data v online prostředí. Diskrétně, efektivně a profesionálně.','onas.png') }}
+{% set ob = ['sluzby.png','firma.png','osoba.png','sklo.png','krize.png'] %}{% set alty = ['Ruka v rukávu obleku klidně zavírá tmavé dveře','Průčelí kancelářské budovy za soumraku','Žena v zeleném kabátu jde ranním náměstím','Muž v obleku se dívá z okna do ulice','Jediné rozsvícené okno v noční budově'] %}{% set kot = ['obsah','firmy','soukromi','monitoring','krize'] %}
+<div class="okruhy">
+{% for o in data.okruhy %}<section class="okruh okruh-{{ kot[loop.index0] }}" id="{{ kot[loop.index0] }}"><div class="okruh-obr">{{ img(ob[loop.index0], alty[loop.index0], sizes='(min-width:900px) 55vw, 100vw') }}</div><div class="okruh-text"><h2>{{ o.nazev }}</h2><p>{{ o.veta }}</p>{{ m.body(o.body) }}{% if kot[loop.index0] == 'krize' %}<a class="krize-tel" href="tel:{{ site.kontakt.telefon|replace(' ','') }}">{{ site.kontakt.telefon }}</a>{% endif %}</div></section>
+{% endfor %}</div>
+{{ m.zaver('porada.png') }}
+{% endblock %}

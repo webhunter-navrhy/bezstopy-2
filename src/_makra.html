@@ -1,0 +1,57 @@
+{% macro hlava(nadpis, text='', obraz='', sklo='.7,.45', sklom='.62,.3', cls='') %}
+<section class="hlava {{ cls }}">
+  <figure class="sklo" data-sklo="{{ sklo }}" data-sklo-m="{{ sklom }}">{{ img(obraz, '', sizes='100vw') }}</figure>
+  <div class="obal hlava-in"><h1>{{ nadpis|safe }}</h1>{% if text %}<p class="uvod">{{ text }}</p>{% endif %}{{ caller() if caller is defined else '' }}</div>
+</section>
+{% endmacro %}
+{% macro prosta(nadpis) %}<section class="hlava-prosta"><div class="obal"><h1>{{ nadpis }}</h1></div></section>{% endmacro %}
+{% macro reference(r, cls='') %}
+<figure class="ref {{ cls }}">
+  <blockquote><p>{{ r.text }}</p></blockquote>
+  <figcaption><strong>{{ r.jmeno }}</strong><span>{{ r.role }}</span></figcaption>
+</figure>
+{% endmacro %}
+{% macro kroky(k) %}
+<ol class="kroky" role="list">{% for x in k %}<li><span class="kroky-c" aria-hidden="true">{{ loop.index }}</span><h3>{{ x.nazev }}</h3><p>{{ x.veta }}</p></li>
+{% endfor %}</ol>
+{% endmacro %}
+{% macro body(b) %}<ul class="body" role="list">{% for p in b %}<li>{{ p|replace('/NRKI, BRKI, SOLUS aj./','(NRKI, BRKI, SOLUS aj.)') }}</li>{% endfor %}</ul>{% endmacro %}
+{% macro cena(c) %}<p class="cena">{{ c|replace(' / měsíc',' <small>/ měsíc</small>')|replace('od ','<small>od</small> ')|safe }}</p>{% endmacro %}
+{% macro balicky(b, cele=false) %}
+{% set z, p, x = b.hlavni[0], b.hlavni[1], b.hlavni[2] %}
+<div class="balicky{% if cele %} balicky-cele{% endif %}">
+  <article class="bal-top">
+    <div class="bal-hl"><h3>{{ p.nazev }}</h3><span>Nejoblíbenější</span></div>
+    {{ cena(p.cena) }}
+    <p class="bal-veta">{{ p.veta }}</p>
+    {{ body(p.body) }}
+    <a class="tl tl-l" href="{{ url('kontakt') }}?balicek={{ p.nazev|urlencode }}">Vybrat balíček</a>
+  </article>
+  <div class="bal-vedle">
+  {% for y in (z, x) %}<article class="bal">
+    <h3>{{ y.nazev }}</h3>{{ cena(y.cena) }}
+    <p class="bal-veta">{{ y.veta }}</p>
+    {% if cele %}{{ body(y.body) }}{% endif %}
+    <a class="odkaz" href="{{ url('kontakt') }}?balicek={{ y.nazev|urlencode }}">Vybrat balíček</a>
+  </article>{% endfor %}
+  </div>
+</div>
+<div class="bal-dalsi">
+  <article class="bal"><h3>{{ b.monitoring.nazev }}</h3>{{ cena(b.monitoring.cena) }}{{ body(b.monitoring.body if cele else b.monitoring.body[:2]) }}<a class="odkaz" href="{{ url('kontakt') }}?balicek=Monitoring">Chci monitoring</a></article>
+  <article class="bal"><h3>{{ b.audit.nazev }}</h3>{{ cena(b.audit.cena) }}<p class="bal-veta">{{ b.audit.veta }}</p>{% if cele %}{{ body(b.audit.body) }}{% endif %}<a class="odkaz" href="{{ url('kontakt') }}?balicek=Firemn%C3%AD%20audit">Poptat audit</a></article>
+</div>
+{% endmacro %}
+{% macro dotazy(f) %}
+<div class="dotazy">{% for x in f %}<details{% if loop.first %} open{% endif %}><summary>{{ x.q }}</summary><p>{{ x.a }}</p></details>{% endfor %}</div>
+{% endmacro %}
+{% macro faqld(f) %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for x in f %}{"@type":"Question","name":{{ x.q|tojson }},"acceptedAnswer":{"@type":"Answer","text":{{ x.a|tojson }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>{% endmacro %}
+{% macro zaver(obraz='onas.png') %}
+<section class="zaver">
+  <div class="zaver-text">
+    <h2>První konzultace je zdarma</h2>
+    <p>Probereme vaši situaci a navrhneme nejlepší řešení. Nezávazně a naprosto diskrétně.</p>
+    <div class="tlacitka"><a class="tl tl-l" href="{{ url('kontakt') }}">Nezávazná konzultace</a><a class="tl tl-o" href="tel:{{ site.kontakt.telefon|replace(' ','') }}">{{ site.kontakt.telefon }}</a></div>
+  </div>
+  <div class="zaver-obr">{{ img(obraz, '', sizes='(min-width:900px) 58vw, 100vw') }}</div>
+</section>
+{% endmacro %}
