@@ -168,7 +168,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 
 /* patička */
 .paticka{background:var(--navy);color:#fff;padding-block:clamp(3.5rem,6vw,6rem) 1.75rem}.zaver+.paticka,main:has(.zaver)+.paticka{border-top:1px solid var(--linka-t)}
-.paticka-in{display:grid;gap:2.5rem}.paticka-znacka img{width:11rem}.paticka-znacka p{margin-top:.8rem;color:var(--tlum-t)}
+.paticka-in{display:grid;gap:2.5rem}.paticka-znacka img{width:13.5rem}.paticka-znacka p{margin-top:.8rem;color:var(--tlum-t)}
 .paticka nav ul{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem}.paticka a{display:inline-flex;min-width:2.75rem;align-items:center;min-height:2.6rem;text-decoration:none}.paticka a:hover{text-decoration:underline;text-underline-offset:.3em}
 address{display:grid;font-style:normal;justify-items:start}address a{font-size:1.3rem;font-weight:500}address span{color:var(--tlum-t);margin-top:.6rem}
 .paticka-pravni{display:flex;flex-wrap:wrap;gap:0 2rem;margin-top:2.5rem;color:var(--tlum-t)}.paticka-foto{margin-top:.75rem;font-size:.9375rem;color:var(--tlum-t)}

@@ -1,6 +1,6 @@
 {
  "slug": "bezstopy-2",
- "nazev": "BezStopy",
+ "nazev": "Compls privacy",
  "url": "https://webhunter-navrhy.github.io/bezstopy-2/",
  "base": "/bezstopy-2/",
  "lang": "cs",
@@ -30,7 +30,7 @@
  "formular": {
   "endpoint": "",
   "demo": true,
-  "predmet": "Poptávka z webu bezstopy.cz"
+  "predmet": "Poptávka z webu Compls privacy"
  },
  "nav": [
   {
